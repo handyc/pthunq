@@ -1,3 +1,10 @@
+yes I know that Python with brackets already exists
+
+https://pypi.org/project/brackets/
+
+
+
+
 pthunq 💀
 
 okay let's break this down:
